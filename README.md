@@ -1,4 +1,3 @@
 # todosimple-api
-# todosimple-api
-# todosimple-api
-# todosimple-api
+# 
+Iniciando o aprendizado de RestAPI com Spring Boot
