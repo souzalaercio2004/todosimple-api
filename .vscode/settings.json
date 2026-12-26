@@ -1,0 +1,11 @@
+{
+    "xml.downloadExternalResources.enabled": true,
+    "java.compile.nullAnalysis.mode": "automatic",
+    "cSpell.words": [
+        "laercio",
+        "souza",
+        "todosimple"
+    ],
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
